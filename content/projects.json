@@ -1,0 +1,57 @@
+[
+  {
+    "slug": "robotics",
+    "title": "Robot learning & manipulation",
+    "meta": "2024 — Present · King's College London",
+    "summary": "Investigating human hand kinematics, bimanual manipulation strategies and how skills can be represented and transferred to robotic systems for healthcare applications.",
+    "goal": "Investigate how human manipulation strategies can inform robot learning.",
+    "method": "Egocentric hand kinematics, bimanual strategies and supervised autonomy.",
+    "contribution": "Develop perception and evaluation pipelines for healthcare robotics.",
+    "tags": [
+      "3D vision",
+      "Robotics",
+      "Human motion"
+    ]
+  },
+  {
+    "slug": "malaria",
+    "title": "AI for malaria microscopy",
+    "meta": "2023 — 2025 · Carnegie Mellon University Africa",
+    "summary": "Developing automated parasite segmentation and multi-species identification workflows using U-Net and Mask R-CNN, with a focus on reproducible medical image analysis.",
+    "goal": "Support automated analysis of malaria microscopy.",
+    "method": "U-Net binary segmentation and Mask R-CNN instance segmentation.",
+    "contribution": "Annotate microscopy images and develop training, testing and evaluation workflows.",
+    "tags": [
+      "Segmentation",
+      "Deep learning",
+      "Microscopy"
+    ]
+  },
+  {
+    "slug": "tbi",
+    "title": "Traumatic brain injury prediction",
+    "meta": "2024 · Graduate capstone",
+    "summary": "Combining neuroimaging, radiomics, diffusion tensor imaging and biological markers in a multimodal prediction workflow, including a TimesNet-based model.",
+    "goal": "Investigate early prediction of traumatic brain injury.",
+    "method": "MRI preprocessing, radiomics, diffusion tensor imaging, biological markers and TimesNet.",
+    "contribution": "Contribute to multimodal fusion and predictive model evaluation.",
+    "tags": [
+      "Neuroimaging",
+      "Radiomics",
+      "Predictive modelling"
+    ]
+  },
+  {
+    "slug": "sports",
+    "title": "Automated sports score recognition",
+    "meta": "World As One · Technical contribution",
+    "summary": "Supporting the development of an automated score-reading system, applying computer vision to a practical sports technology problem.",
+    "goal": "Support automated reading of sports scores.",
+    "method": "Applied computer vision.",
+    "contribution": "Technical contribution to the World As One sports project.",
+    "tags": [
+      "Computer vision",
+      "Applied AI"
+    ]
+  }
+]

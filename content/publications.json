@@ -1,0 +1,18 @@
+[
+  {
+    "year": "2026",
+    "title": "Mask R-CNN for Automated Multi-Species Malaria Parasite Detection",
+    "authors": "Eugenia Mawuenya Akpo, N’guessan Yves-Roland Douha, Carine Pierrette Mukamakuza",
+    "venue": "Advances in Digital Health and Medical Bioengineering II, pp. 312–320",
+    "url": "https://link.springer.com/book/10.1007/978-3-032-23952-5?page=2",
+    "label": "Publisher contents"
+  },
+  {
+    "year": "2024",
+    "title": "Binary Segmentation of Malaria Parasites Using U-Net Segmentation Approach: A Case of Rwanda",
+    "authors": "Eugenia M. Akpo, Carine P. Mukamakuza",
+    "venue": "Springer book chapter",
+    "url": "https://doi.org/10.1007/978-981-97-4581-4_12",
+    "label": "DOI"
+  }
+]

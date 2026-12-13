@@ -1,0 +1,22 @@
+[
+  [
+    "Programming",
+    "Python, SQL"
+  ],
+  [
+    "Machine learning & data science",
+    "Deep learning, statistical analysis, predictive modelling, classification, segmentation, model evaluation"
+  ],
+  [
+    "Computer vision & medical AI",
+    "Image processing, 3D vision, radiomics, diffusion tensor imaging"
+  ],
+  [
+    "Libraries & tools",
+    "NumPy, Pandas, SciPy, scikit-learn, TensorFlow, Power BI, Excel"
+  ],
+  [
+    "Robotics",
+    "Human motion analysis, robotic manipulation, supervised autonomy, deformable-object manipulation"
+  ]
+]
