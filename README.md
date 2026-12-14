@@ -1,4 +1,4 @@
-# Eugenia Mawuenya Akpo — Portfolio v2
+# Eugenia Mawuenya Akpo — Portfolio
 
 Dependency-free static website. GitHub Pages publishes main/root.
 
